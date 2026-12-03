@@ -1,0 +1,86 @@
+{
+  "scripts": [
+    {
+      "file": "scripts/run_f2f_eval_100.py",
+      "source": "FlashAV2AV/scripts/run_f2f_eval_100.py",
+      "source_sha256": "5a180484b3820f944aad9649e7089e73cd4a52988e7bb63585f430bc74c71387",
+      "packaged_sha256": "07d22fa41d2c2a6672e034e1f2bd48776cef386dbb1302c0e61aad49622ed173"
+    },
+    {
+      "file": "scripts/evaluate_f2f_metrics.py",
+      "source": "FlashAV2AV/scripts/evaluate_f2f_metrics.py",
+      "source_sha256": "f305daf0ad8a4bff1077cd22829dbbdae1ca00739ccbb93c11e98af385681a86",
+      "packaged_sha256": "f2c8582c8d56551861403ea6e9ce938f0f093d9e1f0d782d016e80507bb82122"
+    },
+    {
+      "file": "scripts/evaluate_f2f_identity_motion.py",
+      "source": "FlashAV2AV/scripts/evaluate_f2f_identity_motion.py",
+      "source_sha256": "269d77ec14e7164c65c374f1cc5849d6628218935095cd715eef3fbfb913a80d",
+      "packaged_sha256": "2e60f8f1c312fdf78f152468ca1c30b119bb2a84c74a5c4a29b355146906ba68"
+    },
+    {
+      "file": "scripts/run_vbench_dimension.py",
+      "source": "FlashAV2AV/scripts/run_vbench_dimension.py",
+      "source_sha256": "f30a424bc13edac65e1f5ca0af3c235344f0a99ed63d6448a0a9a2db3351f9fb",
+      "packaged_sha256": "f30a424bc13edac65e1f5ca0af3c235344f0a99ed63d6448a0a9a2db3351f9fb"
+    },
+    {
+      "file": "scripts/run_videoreward_mq.py",
+      "source": "FlashAV2AV/scripts/run_videoreward_mq.py",
+      "source_sha256": "94fddf4510234149680c047f64785d01444b7663e1c4622c09add11202eb618f",
+      "packaged_sha256": "94fddf4510234149680c047f64785d01444b7663e1c4622c09add11202eb618f"
+    },
+    {
+      "file": "scripts/evaluate_motion_diversity.py",
+      "source": "FlashAV2AV/scripts/evaluate_motion_diversity.py",
+      "source_sha256": "aab9b86d6d07a1705531aa0f2391bfdf6a8e136bb29914a1e1029e59de4f8ff4",
+      "packaged_sha256": "aab9b86d6d07a1705531aa0f2391bfdf6a8e136bb29914a1e1029e59de4f8ff4"
+    },
+    {
+      "file": "scripts/evaluate_listener_naturalness_local.py",
+      "source": "OpenVA-Dialogue/scripts/evaluate_listener_naturalness_local.py",
+      "source_sha256": "f21ef6eec15caa0704eb7132130b79d8dd7e3ed66de6f6e949385b6afbfb96d4",
+      "packaged_sha256": "f21ef6eec15caa0704eb7132130b79d8dd7e3ed66de6f6e949385b6afbfb96d4"
+    },
+    {
+      "file": "scripts/evaluate_openva_avsync.py",
+      "source": "OpenVA-Dialogue/scripts/reevaluate_av_sync_vidu_protocol.py",
+      "source_sha256": "11f9ab40da39cac3bd508c60e4b5d5cd5dd8d5b4b539a865e1bb024c1698acac",
+      "packaged_sha256": "9cab9cb77896bbe77bff4811c99cd5aef4a907ac0ffc901bb72905427bbd7387"
+    },
+    {
+      "file": "scripts/benchmark_single_gpu.py",
+      "source": "OpenVA-Dialogue/scripts/benchmark_single_gpu.py",
+      "source_sha256": "af4703dfa7d3bf8fa3486cb90f57f21fd9a2ca4d54786c31ccdfacf85c90fa5a",
+      "packaged_sha256": "af4703dfa7d3bf8fa3486cb90f57f21fd9a2ca4d54786c31ccdfacf85c90fa5a"
+    },
+    {
+      "file": "scripts/measure_browser_playback_latency.py",
+      "source": "OpenVA-Dialogue/scripts/measure_browser_playback_latency.py",
+      "source_sha256": "99d5fd9f2fc6775b800e379c88a4e7aacb26ea27440f804c683306aea78cb140",
+      "packaged_sha256": "99d5fd9f2fc6775b800e379c88a4e7aacb26ea27440f804c683306aea78cb140"
+    },
+    {
+      "file": "scripts/summarize_first_vs_middle_latency.py",
+      "source": "OpenVA-Dialogue/scripts/summarize_first_vs_middle_latency.py",
+      "source_sha256": "a2c6ee550be27dc15e5fbc204eea6b5a6382a823e3fb33ea83f4b4870296c5ee",
+      "packaged_sha256": "a2c6ee550be27dc15e5fbc204eea6b5a6382a823e3fb33ea83f4b4870296c5ee"
+    },
+    {
+      "file": "scripts/summarize_fullstack_memory_ablation.py",
+      "source": "OpenVA-Dialogue/scripts/summarize_fullstack_memory_ablation_20cases.py",
+      "source_sha256": "2d120f3309267044554645f284fd32602ba1754abd4c45129fdf7cd78a21f466",
+      "packaged_sha256": "e0dad223964a9be7d3579868ceff487de26ceba6e8faa044a04de9a7b8993b13"
+    }
+  ],
+  "changes": [
+    "Portable external model paths; complete OpenVA 100-case evaluation.",
+    "2026-12-03: removed baseline-specific scripts and all baseline demos; renamed shared OpenVA SyncNet evaluator; retained original source hashes for attribution."
+  ],
+  "openva_full_suite_helpers": [
+    "scripts/openva_scope.py",
+    "scripts/openva_memory.py",
+    "scripts/evaluate_openva_full.py",
+    "tests/test_openva_full.py"
+  ]
+}

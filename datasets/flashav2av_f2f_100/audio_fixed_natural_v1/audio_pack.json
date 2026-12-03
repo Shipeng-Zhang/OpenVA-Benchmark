@@ -1,0 +1,22 @@
+{
+  "pack": "FlashAV2AV-F2F-100-fixed-natural-audio",
+  "version": "1.0.0",
+  "generated_at": "2026-09-01T16:48:34+0800",
+  "cases_path": "datasets/flashav2av_f2f_100/cases.jsonl",
+  "cases_sha256": "1937d6ebc26a8d7d6d8ec9f106972613803d652a1e20e76df9b4ea515070c590",
+  "manifest_sha256": "0e47e346a3ac550658335dd422fa3e0a0ebbefdd33e5937b7f0900450b95a4cd",
+  "engine": "Microsoft Edge neural TTS via edge-tts 7.2.3",
+  "primary_voice": "zh-CN-XiaoxiaoNeural",
+  "case_count": 100,
+  "turn_count": 552,
+  "speech_turn_count": 550,
+  "nonverbal_turn_count": 1,
+  "silence_turn_count": 1,
+  "total_duration_seconds": 2466.034,
+  "total_wav_bytes": 78937376,
+  "limitations": [
+    "This frozen pack is suitable for repeatable automated regression, not room-acoustic testing.",
+    "Cloud synthesis may change over time; share the WAV files and manifest instead of rebuilding for comparisons.",
+    "Check your organization's Microsoft service terms before redistributing the generated audio outside the team."
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "dataset": "FlashAV2AV-F2F-100",
+  "version": "1.0.0",
+  "policy": "Only KdConv and CrossWOZ utterances are redistributed verbatim. All other entries are original evaluation protocols; their named datasets informed task design only.",
+  "redistributed_sources": [
+    {
+      "name": "KdConv",
+      "url": "https://github.com/thu-coai/KdConv",
+      "license": "Apache-2.0",
+      "included": "20 excerpts from data/{film,music,travel}/test.json",
+      "locator_field": "source.locator",
+      "use": "natural multi-turn knowledge-grounded conversation"
+    },
+    {
+      "name": "CrossWOZ",
+      "url": "https://github.com/thu-coai/crosswoz",
+      "license": "Apache-2.0",
+      "included": "15 excerpts from data/crosswoz/test.json.zip",
+      "locator_field": "source.locator",
+      "use": "Chinese multi-domain spoken-task simulation"
+    }
+  ],
+  "protocol_references_not_redistributed": [
+    {
+      "name": "EmoDialogCN-21.8K",
+      "url": "https://huggingface.co/datasets/EmoDialogCN/EmoDialogCN-21.8K",
+      "license": "CC-BY-NC-SA-4.0; gated access",
+      "content_included": false,
+      "use": "Mandarin dyadic emotion and face-to-face scenario coverage"
+    },
+    {
+      "name": "Seamless Interaction",
+      "url": "https://github.com/facebookresearch/seamless_interaction",
+      "license": "CC-BY-NC-4.0",
+      "content_included": false,
+      "use": "co-located face-to-face interaction, turn timing and non-verbal behavior"
+    },
+    {
+      "name": "ESConv",
+      "url": "https://github.com/thu-coai/Emotional-Support-Conversation",
+      "license": "research-use terms in upstream repository",
+      "content_included": false,
+      "use": "emotional-support strategies and listen-before-advice cases"
+    },
+    {
+      "name": "LoCoMo",
+      "url": "https://github.com/snap-research/locomo",
+      "license": "verify upstream terms before downloading or redistributing",
+      "content_included": false,
+      "use": "long-term conversational memory probes"
+    },
+    {
+      "name": "REACT/NoXi",
+      "url": "https://github.com/reactmultimodalchallenge/baseline_react2024",
+      "license": "dataset access and research terms apply upstream",
+      "content_included": false,
+      "use": "listener reaction, overlap and non-verbal event protocols"
+    },
+    {
+      "name": "Seed-TTS-Eval",
+      "url": "https://github.com/BytedanceSpeech/seed-tts-eval",
+      "license": "verify per upstream evaluation subset",
+      "content_included": false,
+      "use": "voice-conversion/TTS intelligibility and speaker-similarity metric design"
+    },
+    {
+      "name": "CoVoST 2",
+      "url": "https://github.com/facebookresearch/covost",
+      "license": "CoVoST annotations are CC0; Common Voice audio retains its own terms",
+      "content_included": false,
+      "use": "multilingual speech-translation scenario design"
+    },
+    {
+      "name": "CVSS",
+      "url": "https://github.com/google-research-datasets/cvss",
+      "license": "verify upstream data and source-corpus licenses",
+      "content_included": false,
+      "use": "speech-to-speech translation and voice-style preservation"
+    },
+    {
+      "name": "MagicData-RAMC",
+      "url": "https://www.openslr.org/123/",
+      "license": "CC-BY-NC-ND-4.0",
+      "content_included": false,
+      "use": "reference only for realistic Mandarin spontaneous speech; ND content is not adapted"
+    },
+    {
+      "name": "SpokenWOZ",
+      "url": "https://spokenwoz.github.io/SpokenWOZ-github.io/",
+      "license": "CC-BY-NC-4.0",
+      "content_included": false,
+      "use": "reference only for realistic spoken task-oriented conditions"
+    }
+  ],
+  "excluded_identity_media": "No voice samples, face videos, speaker identities, or biometric templates are included. Voice-conversion cases require separately obtained, explicit speaker consent."
+}

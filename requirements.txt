@@ -1,0 +1,19 @@
+# Python 3.11; install PyTorch appropriate to your CUDA runtime separately.
+numpy<2
+scipy
+opencv-python
+soundfile
+python_speech_features
+torch
+torchaudio
+torchvision
+transformers>=4.45,<5
+accelerate
+Pillow
+jieba
+funasr
+modelscope
+insightface
+onnxruntime-gpu
+websockets>=14
+selenium
